@@ -20,7 +20,7 @@ AI 에이전트(Claude Code·Codex·OpenClaw) 도구, 한글(HWP) 문서 자동�
 | [paper-loop](https://github.com/jkf87/paper-loop) | Paper Loop: 리뷰가 실험을 재설계하는 자기참조 AI-for-Science 하네스 (Claude Code 기반 Whisper LoRA 사례, 코드·로그·리뷰·프롬프트 전량 공개) | 1 |
 | [taste-profile-landing](https://github.com/jkf87/taste-profile-landing) | Self-contained Codex skill for turning taste references into production landing pages | 1 |
 | [storybook-taste-archive](https://github.com/jkf87/storybook-taste-archive) | A Storybook reference system for collecting taste and turning it into reusable design rules. | 0 |
-| [app-inventor-aia-loop-skill](https://github.com/jkf87/app-inventor-aia-loop-skill) | Officially grounded Codex skill for building, repairing, and validating MIT App Inventor AIA projects | 1 |
+| [app-inventor-aia-loop-skill](https://github.com/jkf87/app-inventor-aia-loop-skill) | Officially grounded Codex skill for building, repairing, and validating MIT App Inventor AIA projects | 2 |
 | [sky-chrome-screenshot-skill](https://github.com/jkf87/sky-chrome-screenshot-skill) | Agent Skill for controlling real Chrome with node_repl and @oai/sky and returning actual screenshots | 1 |
 | [remotion-skill](https://github.com/jkf87/remotion-skill) | Remotion best practices skill for AI agents | 1 |
 | [aaicon](https://github.com/jkf87/aaicon) | Claude Code skill for AAICon 1-page Korean conference abstract .docx — with optional Codex-based figure generation | 0 |
@@ -30,7 +30,7 @@ AI 에이전트(Claude Code·Codex·OpenClaw) 도구, 한글(HWP) 문서 자동�
 | 프로젝트 | 설명 | ★ |
 |---|---|---:|
 | [ohmyclaw](https://github.com/jkf87/ohmyclaw) | OpenClaw Plan→Work→Review workflow engine with model routing | 59 |
-| [openclaw-kakao](https://github.com/jkf87/openclaw-kakao) | kmsg Skill for openclaw - KakaoTalk 메시지 자동화 스킬 | 19 |
+| [openclaw-kakao](https://github.com/jkf87/openclaw-kakao) | kmsg Skill for openclaw - KakaoTalk 메시지 자동화 스킬 | 20 |
 | [openclaw-codex-image-gen](https://github.com/jkf87/openclaw-codex-image-gen) | OpenClaw plugin for Codex CLI image generation ($imagegen) | 15 |
 | [openclaw-session-router](https://github.com/jkf87/openclaw-session-router) | OpenClaw dashboard session router — manual + Jev-judged auto routing of messages to agent sessions (MIT) | 0 |
 | [openclaw-claude-session-bridge](https://github.com/jkf87/openclaw-claude-session-bridge) | TypeScript CLI/library for maintaining durable Claude Code ACP sessions through OpenClaw session primitives | 1 |
@@ -51,8 +51,8 @@ AI 에이전트(Claude Code·Codex·OpenClaw) 도구, 한글(HWP) 문서 자동�
 
 | 프로젝트 | 설명 | ★ |
 |---|---|---:|
-| [hwp-mcp](https://github.com/jkf87/hwp-mcp) | mcp for handling hwp | 270 |
-| [hwpx-skill](https://github.com/jkf87/hwpx-skill) | AI 에이전트용 HWPX(.hwpx) 문서 생성 스킬 - 한컴오피스 한글 문서를 마크다운/텍스트/URL에서 자동 생성 | 309 |
+| [hwp-mcp](https://github.com/jkf87/hwp-mcp) | mcp for handling hwp | 271 |
+| [hwpx-skill](https://github.com/jkf87/hwpx-skill) | AI 에이전트용 HWPX(.hwpx) 문서 생성 스킬 - 한컴오피스 한글 문서를 마크다운/텍스트/URL에서 자동 생성 | 316 |
 | [hwp2hwpx-python-refactor](https://github.com/jkf87/hwp2hwpx-python-refactor) | Pure Python HWP to HWPX converter focused on Hancom compatibility and rendering fidelity | 4 |
 | [lecture-ppt-generator](https://github.com/jkf87/lecture-ppt-generator) | Korean lecture storyboard → production PPTX. AI agent skill with html2pptx pipeline, 40 icons, CJK overflow fix. | 2 |
 | [class-loop](https://github.com/jkf87/class-loop) | Codex skill for creating Korean class PPTX and HWPX lesson materials from video and teaching content | 3 |
@@ -119,4 +119,4 @@ AI 에이전트(Claude Code·Codex·OpenClaw) 도구, 한글(HWP) 문서 자동�
 
 ---
 
-공개 저장소 71개 · 2026-11-16 갱신 · `node scripts/build-readme.mjs`로 다시 만들어요. 목록과 분류는 [projects.json](projects.json)에서 고쳐요.
+공개 저장소 71개 · 2026-11-23 갱신 · `node scripts/build-readme.mjs`로 다시 만들어요. 목록과 분류는 [projects.json](projects.json)에서 고쳐요.
