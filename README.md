@@ -14,7 +14,7 @@ AI 에이전트(Claude Code·Codex·OpenClaw) 도구, 한글(HWP) 문서 자동�
 | [mod-guide](https://github.com/jkf87/mod-guide) · [사이트](https://mods.guide) | Unofficial community guide to Claude Code mods (function hooks) in 6 languages, with a searchable mod directory | 1 |
 | [jev-cc](https://github.com/jkf87/jev-cc) | Jev(TypeSafe)가 요청을 먼저 판정하고 필요한 작업만 알맞은 Claude 모델의 claude -p로 넘기는 로컬 라우터 · Claude Code skill | 0 |
 | [jev-codex](https://github.com/jkf87/jev-codex) | Jev-first local model router and Codex skill: choose a suitable model, then execute once. | 0 |
-| [gjc-agy-skill](https://github.com/jkf87/gjc-agy-skill) | GJC(가재코드) 스킬 — Antigravity CLI(agy) 연동: 비전/OCR, 이미지 생성, print 모드 레시피. 실측 기반 함정 문서 포함 | 16 |
+| [gjc-agy-skill](https://github.com/jkf87/gjc-agy-skill) | GJC(가재코드) 스킬 — Antigravity CLI(agy) 연동: 비전/OCR, 이미지 생성, print 모드 레시피. 실측 기반 함정 문서 포함 | 17 |
 | [antigravity-usage](https://github.com/jkf87/antigravity-usage) | Google Antigravity IDE & CLI 실시간 모델 쿼터(/usage) 조회 스킬 | 2 |
 | [deck-loop](https://github.com/jkf87/deck-loop) | 정부 보고 PPT 스타일 슬라이드 제작 루프: 원고→pptxgenjs 조판→글자폭 실측→LibreOffice 렌더 계측→멱등 게이트 (Claude Code skill) | 0 |
 | [paper-loop](https://github.com/jkf87/paper-loop) | Paper Loop: 리뷰가 실험을 재설계하는 자기참조 AI-for-Science 하네스 (Claude Code 기반 Whisper LoRA 사례, 코드·로그·리뷰·프롬프트 전량 공개) | 1 |
@@ -51,8 +51,8 @@ AI 에이전트(Claude Code·Codex·OpenClaw) 도구, 한글(HWP) 문서 자동�
 
 | 프로젝트 | 설명 | ★ |
 |---|---|---:|
-| [hwp-mcp](https://github.com/jkf87/hwp-mcp) | mcp for handling hwp | 271 |
-| [hwpx-skill](https://github.com/jkf87/hwpx-skill) | AI 에이전트용 HWPX(.hwpx) 문서 생성 스킬 - 한컴오피스 한글 문서를 마크다운/텍스트/URL에서 자동 생성 | 316 |
+| [hwp-mcp](https://github.com/jkf87/hwp-mcp) | mcp for handling hwp | 272 |
+| [hwpx-skill](https://github.com/jkf87/hwpx-skill) | AI 에이전트용 HWPX(.hwpx) 문서 생성 스킬 - 한컴오피스 한글 문서를 마크다운/텍스트/URL에서 자동 생성 | 328 |
 | [hwp2hwpx-python-refactor](https://github.com/jkf87/hwp2hwpx-python-refactor) | Pure Python HWP to HWPX converter focused on Hancom compatibility and rendering fidelity | 4 |
 | [lecture-ppt-generator](https://github.com/jkf87/lecture-ppt-generator) | Korean lecture storyboard → production PPTX. AI agent skill with html2pptx pipeline, 40 icons, CJK overflow fix. | 2 |
 | [class-loop](https://github.com/jkf87/class-loop) | Codex skill for creating Korean class PPTX and HWPX lesson materials from video and teaching content | 3 |
@@ -105,7 +105,7 @@ AI 에이전트(Claude Code·Codex·OpenClaw) 도구, 한글(HWP) 문서 자동�
 
 | 프로젝트 | 설명 | ★ |
 |---|---|---:|
-| [murmur](https://github.com/jkf87/murmur) | Realtime speech transcription & translation for Apple Silicon Mac | 22 |
+| [murmur](https://github.com/jkf87/murmur) | Realtime speech transcription & translation for Apple Silicon Mac | 24 |
 | [layer-split-releases](https://github.com/jkf87/layer-split-releases) | Layer Split installers and release notes | 1 |
 | [screenshot-markup-picker-releases](https://github.com/jkf87/screenshot-markup-picker-releases) | ScreenshotMarkupPicker macOS 앱 배포와 릴리스 노트 | 2 |
 | [klef-collector-releases](https://github.com/jkf87/klef-collector-releases) | KLEF 공람문서 요약: 공개 다운로드, Windows 로컬 도우미 및 Chrome 확장 설치 안내 | 5 |
@@ -119,4 +119,4 @@ AI 에이전트(Claude Code·Codex·OpenClaw) 도구, 한글(HWP) 문서 자동�
 
 ---
 
-공개 저장소 71개 · 2026-11-23 갱신 · `node scripts/build-readme.mjs`로 다시 만들어요. 목록과 분류는 [projects.json](projects.json)에서 고쳐요.
+공개 저장소 71개 · 2026-11-30 갱신 · `node scripts/build-readme.mjs`로 다시 만들어요. 목록과 분류는 [projects.json](projects.json)에서 고쳐요.
